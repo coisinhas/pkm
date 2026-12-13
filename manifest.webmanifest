@@ -1,0 +1,1 @@
+{"name": "Meu \u00e1lbum Pok\u00e9mon", "short_name": "Pok\u00e9mon", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f5f1fa", "theme_color": "#302344", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
